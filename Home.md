@@ -7,7 +7,8 @@ New developers, designers and ideator are welcomed to join.
 * apple touch icons
 * config files
 * visualize tracking info from google analytics within budget app
-* i18n
+* i18n (consider rails)
+* automatic asset precompilation (consider rails)
 
 ## Plans
 * create HRM2 data micro format (json based)
