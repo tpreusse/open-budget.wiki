@@ -1,1 +1,16 @@
 Welcome to the open-budget wiki!
+New developers, designers and ideator are welcomed to join.
+
+## ToDo
+* add scales, visualizing radius scale and color scale
+* search function (regex local in browser)
+* apple touch icons
+* config files
+* visualize tracking info from google analytics within budget app
+* i18n
+
+## Plans
+* create HRM2 data micro format (json based)
+* social editing, sharing and publishing (maybe use git for version tracking of json files)
+* experiment with d3 force links
+* more data
