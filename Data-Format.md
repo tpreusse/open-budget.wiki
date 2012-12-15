@@ -30,7 +30,7 @@ A small description of `bern-budget2013.json`
         }
     }
 
-Currently the hierarchy is hard coded. However it won't be too much work to make it generic with a manifest in the root node, please open a issue if you want this with requirements / suggestions from your side.
+Currently the hierarchy is hard coded. However it won't be too much work to make it generic with a manifest in the root node, please open a issue if you want this with requirements / suggestions from your side. You can adapt the labels in `table.js:37`.
 
 ### A node
     {
@@ -52,7 +52,7 @@ Currently the hierarchy is hard coded. However it won't be too much work to make
         }
     }
 
-`revenue` and `gross_cost` is hard coded, budgets and the years can be changed in scripts/nodes.js:41
+`revenue` and `gross_cost` is hard coded, budgets and the years can be changed in `scripts/nodes.js:41`
 
     var valuesAccessorForNodeType = {
         'revenue': valuesAccessor('revenue', 'budgets', '2013', '2012'),
