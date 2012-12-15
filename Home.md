@@ -3,7 +3,6 @@ Welcome to the open-budget wiki!
 ## ToDo
 * add scales, visualizing radius scale and color scale
 * search function (regex local in browser)
-* apple touch icons
 * config files
 * visualize tracking info from google analytics within budget app
 * i18n (consider rails)
