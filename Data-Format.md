@@ -17,7 +17,7 @@ A small description of `bern-budget2013.json`
                         "PG010000": {
                             /* node data */ 
                             "products": {
-                                /* products of product groups */
+                                /* products of product group */
                                 /* id -> node object */
                                 "P010010": {
                                     /* node data */ 
