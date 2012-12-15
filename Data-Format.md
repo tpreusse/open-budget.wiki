@@ -1,6 +1,7 @@
 A small description of `bern-budget2013.json`
 
 ### Basic Hierarchy
+```javascript
     {
         /* directorates */
         /* id -> node object */
@@ -29,10 +30,12 @@ A small description of `bern-budget2013.json`
             }
         }
     }
+```
 
 Currently the hierarchy is hard coded. However it won't be too much work to make it generic with a manifest in the root node, please open a issue if you want this with requirements / suggestions from your side. You can adapt the labels in `table.js:37`.
 
 ### A node
+```javascript
     {
         /* this is node data */ 
         "number": "1000", // id (optional, if not present the key in the parent object is used)
@@ -51,13 +54,15 @@ Currently the hierarchy is hard coded. However it won't be too much work to make
             }
         }
     }
+```
 
 `revenue` and `gross_cost` is hard coded, budgets and the years can be changed in `scripts/nodes.js:41`
-
+```javascript
     var valuesAccessorForNodeType = {
         'revenue': valuesAccessor('revenue', 'budgets', '2013', '2012'),
         'gross_cost': valuesAccessor('gross_cost', 'budgets', '2013', '2012')
     };
+```
 
 Everything else you see in `data/bern-budget2013.json` is arbitrary data that is not used at the moment.
 
