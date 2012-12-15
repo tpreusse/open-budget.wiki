@@ -34,7 +34,7 @@ Currently the hierarchy is hard coded. However it won't be too much work to make
 
 ### A node
     {
-        /* this is the node data */ 
+        /* this is node data */ 
         "number": "1000", // id (optional, if not present the key in the parent object is used)
         "name": "Gemeinde und Beh\u00f6rden", // name
         "acronym": "GuB", // acronym (optional, nice to have, currently not used)
