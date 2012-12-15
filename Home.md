@@ -20,3 +20,6 @@ Welcome to the open-budget wiki!
 * jQuery 1.7+
 * d3.js 2.0+ 
 * underscore.js
+
+## Documentation
+* [Data Format](https://github.com/tpreusse/open-budget/wiki/Data-Format)
