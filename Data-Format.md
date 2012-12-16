@@ -1,4 +1,4 @@
-A small description of `bern-budget2013.json`
+A small description of `bern-budget2013.json`. Below the examples contain JavaScript comments in your actual JSON file your are not allowed to have those comments (valid JS, invalid JSON).
 
 ### Basic Hierarchy
 ```javascript
