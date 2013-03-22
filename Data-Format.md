@@ -3,43 +3,24 @@ A small description of `bern-budget2013.json`. Below the examples contain JavaSc
 ### Basic Hierarchy
 ```javascript
     {
-        /* directorates */
-        /* id -> node object */
-        "1000": {
-            /* node data */ 
-            "agencies": {
-                /* agencies of directorate */
-                /* id -> node object */
-                "010": {
-                    /* node data */
-                    "product_groups": {
-                        /* product groups of agency */
-                        /* id -> node object */
-                        "PG010000": {
-                            /* node data */ 
-                            "products": {
-                                /* products of product group */
-                                /* id -> node object */
-                                "P010010": {
-                                    /* node data */ 
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
+        "meta": {
+            "name": "Stadt Bern Budget 2013",
+            "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"]
+        },
+        "nodes": [{
+            /* node data */
+        }, {
+            /* node data */
+        }]
     }
 ```
-
-Currently the hierarchy is hard coded. However it won't be too much work to make it generic with a manifest in the root node, please open a issue if you want this with requirements / suggestions from your side. You can adapt the labels in `table.js:37`.
 
 ### A node
 ```javascript
     {
         /* this is node data */ 
-        "number": "1000", // id (optional, if not present the key in the parent object is used)
-        "name": "Gemeinde und Beh\u00f6rden", // name
+        "id": "1000",
+        "name": "Gemeinde und Beh\u00f6rden",
         "acronym": "GuB", // acronym (optional, nice to have, currently not used)
         "gross_cost": {
             "budgets": { // budgets || accounts
@@ -53,6 +34,7 @@ Currently the hierarchy is hard coded. However it won't be too much work to make
                 "2012": 0 // year - 1
             }
         }
+        "revenue": [/* array of node data objects */]
     }
 ```
 
@@ -70,5 +52,4 @@ Also note: For production you can create a cache with pre-processed values and w
 
 ### ToDo
 * clean up
-* make generic
 * better docu
