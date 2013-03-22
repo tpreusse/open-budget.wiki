@@ -34,7 +34,7 @@ A small description of `bern-budget2013.json`. Below the examples contain JavaSc
                 "2012": 0 // year - 1
             }
         }
-        "revenue": [/* array of node data objects */]
+        "children": [/* array of node data objects */]
     }
 ```
 
