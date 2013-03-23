@@ -3,10 +3,11 @@ Welcome to the open-budget wiki!
 ## ToDo
 * add scales, visualizing radius scale and color scale
 * search function (regex local in browser)
-* config files
 * visualize tracking info from google analytics within budget app
-* i18n (consider rails)
-* automatic asset precompilation (consider rails)
+* i18n
+* add sums to table
+* display comments
+* diff percent when null -> ∞
 
 ## Plans
 * create HRM2 data micro format (json based)
