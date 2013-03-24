@@ -4,8 +4,15 @@ A small description of `bern-budget2013.json`. Below the examples contain JavaSc
 ```javascript
     {
         "meta": {
-            "name": "Stadt Bern Budget 2013",
-            "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"]
+            "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"],
+            "page_title": "Budget Bern...", // page title
+            "description": "", // meta description
+            "h1": "Stadt Bern", // sidebar h1
+            "h2": "Produktegruppen-Budget 2013", // sidebar h2
+            "data_link": "http://www.example.com/budget.pdf", // data source url
+            "data_title": "Offizielles Budget-PDF", // data source link text
+            "uservoice": "VsqIUopbNuYMz7cW5ucG1A", // uservoice id (optional)
+            "html_class": "blue" // html css class for theming (optional)
         },
         "nodes": [{
             /* node data */
