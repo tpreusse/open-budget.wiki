@@ -12,7 +12,9 @@ A small description of `bern-budget2013.json`. Below the examples contain JavaSc
             "data_link": "http://www.example.com/budget.pdf", // data source url
             "data_title": "Offizielles Budget-PDF", // data source link text
             "uservoice": "VsqIUopbNuYMz7cW5ucG1A", // uservoice id (optional)
-            "html_class": "blue" // html css class for theming (optional)
+            "html_class": "blue", // html css class for theming (optional)
+            "gross_cost_label": "Bruttokosten", // label for costs (right side)
+            "revenue_label": "Erlöse" // label for revenue (right side)
         },
         "nodes": [{
             /* node data */
