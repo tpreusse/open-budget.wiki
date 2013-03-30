@@ -4,7 +4,7 @@ A small description of `bern-budget2013.json`. Below the examples contain JavaSc
 ```javascript
     {
         "meta": {
-            "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"],
+            "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"], // used for labels in table, determined by node depth in tree
             "page_title": "Budget Bern...", // page title
             "description": "", // meta description
             "h1": "Stadt Bern", // sidebar h1
