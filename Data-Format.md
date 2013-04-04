@@ -1,6 +1,6 @@
 A small description of `app/data/bern`. Below the examples contain JavaScript comments for explanation, **your JSON files should not contain those comments** (valid JS, invalid JSON).
 
-## Meta Data `meta.json`
+## Meta data `meta.json`
 ```javascript
     "meta": {
         "hierarchy": ["Direktion", "Dienststelle", "Produktegruppe", "Produkt"], // used for labels in table, determined by node depth in tree
@@ -27,7 +27,7 @@ A small description of `app/data/bern`. Below the examples contain JavaScript co
     * /data/:id/(cache|data).json is served through a proxy backed by carrierwave (S3, filesystem & more)
     * alternatively us another relative path and put your file in `public`
 
-## Data JSON `data.json`
+## Data `data.json`
 ```javascript
     [/* array of node data objects */]
 ```
