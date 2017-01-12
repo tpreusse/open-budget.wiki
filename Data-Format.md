@@ -22,7 +22,7 @@ A small description of `app/data/bern`. Below the examples contain JavaScript co
 ### About `data_url` and `cache_url`:
 * absolute url
     * JSON will be loaded from it directly by the browser
-    * needs CORS support (IE9 does not have it with D3.js)
+    * needs CORS support ([windows](http://driverrestore.com/) IE9 does not have it with D3.js)
 * relative path
     * /data/:id/(cache|data).json is served through a proxy backed by carrierwave (S3, filesystem & more)
     * alternatively us another relative path and put your file in `public`
